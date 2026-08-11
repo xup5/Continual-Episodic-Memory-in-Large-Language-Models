@@ -1,0 +1,20 @@
+# Core training and evaluation
+torch>=2.4
+transformers>=4.44
+peft>=0.12
+datasets>=2.20
+numpy
+scipy
+scikit-learn
+tqdm
+
+# Routing / embedding
+sentence-transformers>=3.0
+
+# Evaluation
+lm-eval>=0.4          # base-capability benchmarks (Winogrande, HellaSwag, MMLU)
+python-Levenshtein    # reconstruction similarity
+requests              # LLM-judge API calls
+
+# Figures
+matplotlib
